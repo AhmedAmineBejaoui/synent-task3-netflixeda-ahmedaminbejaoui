@@ -1,0 +1,27 @@
+# Task 3 conformity checklist
+
+- [x] Introduction and Data Science workflow
+- [x] Library imports
+- [x] Dataset loading
+- [x] Shape / columns / info
+- [x] Missing values count and percentage
+- [x] Duplicate checks
+- [x] Cleaning strategy without blanket dropna()
+- [x] Missing-value treatment for categorical fields
+- [x] Date conversion
+- [x] Added year feature
+- [x] Type-specific duration parsing
+- [x] Descriptive statistics
+- [x] Movies vs TV Shows analysis
+- [x] Ratings analysis
+- [x] Genre analysis with split + explode
+- [x] Country analysis with split + explode
+- [x] Release-year trend
+- [x] Titles-added trend
+- [x] Movies vs TV Shows over time
+- [x] Correlation analysis
+- [x] Correlation kept separate for movie minutes vs TV seasons
+- [x] 4–6 dynamic key insights
+- [x] Conclusion
+- [x] Figure export
+- [x] Cleaned CSV export

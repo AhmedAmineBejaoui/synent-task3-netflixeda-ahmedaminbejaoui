@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated deliverables (local only — dataset via link, see data/README.md)
+data/*.csv
+notebooks/outputs/
+notebooks/data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Internal tooling
+.refact/
