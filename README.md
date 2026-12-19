@@ -1,3 +1,30 @@
+<!-- portfolio-language-guide -->
+# synent-task3-netflixeda-ahmedaminbejaoui
+
+**English** · [Deutsch](#deutsch) · [Français](#français)
+
+Explore the synent-task3-netflixeda-ahmedaminbejaoui source code and existing documentation. · Jupyter Notebook
+
+<details>
+<summary>Deutsch</summary>
+
+## Deutsch
+
+Quellcode und vorhandene Dokumentation von synent-task3-netflixeda-ahmedaminbejaoui entdecken. · Jupyter Notebook
+
+</details>
+
+<details>
+<summary>Français</summary>
+
+## Français
+
+Découvrir le code source et la documentation existante de synent-task3-netflixeda-ahmedaminbejaoui. · Jupyter Notebook
+
+</details>
+
+---
+
 # Netflix Movies and TV Shows — Exploratory Data Analysis
 
 **Author:** Ahmed Amin Bejaoui
